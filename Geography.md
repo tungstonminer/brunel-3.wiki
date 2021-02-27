@@ -35,7 +35,7 @@ and birds on the beach itself.
 
 *Animals*
 
-  * Horseshoe Crab
+  * Horseshoe Crabs (common)
 
 *Vegetables*
 
@@ -59,9 +59,9 @@ walruses who come to sun themselves on the shore.
 
 *Animals*
 
-  * Horseshoe Crab
-  * Walrus
-  * Polar Bear (uncommon)
+  * Horseshoe Crabs (common)
+  * Walrus (common)
+  * Polar Bears (uncommon)
 
 *Vegetables*
 
@@ -86,7 +86,7 @@ boundary between land and sea.
 
 *Animals*
 
-  *
+  *Crabs (common)
 
 *Vegetables*
 
@@ -112,7 +112,9 @@ you'd expect to find there.
 
 *Animals*
 
-  *
+  * Coyotes (common)
+  * Tarantulas (uncommon)
+  * Blaze (in caves)
 
 *Vegetables*
 
@@ -141,7 +143,11 @@ dangerous, the man-eating plant, the Foliaath, hides among the dense foliage.
 
 *Animals*
 
-  *
+  * Dart Frogs (common)
+  * Song Birds (common)
+  * Parrots (common)
+  * Ocelots (uncommon)
+  * Foliaath (uncommon)
 
 
 *Vegetables*
@@ -173,7 +179,10 @@ creatures come out including the beautiful (and benign) Lantern, and the ugly
 
 *Animals*
 
-  *
+  * Mooshroom Cows (common)
+  * Song Birds (common)
+  * Phesants (common)
+  * Havana Rabbits (common)
 
 *Vegetables*
 
@@ -202,7 +211,16 @@ territorial.
 
 *Animals*
 
-  *
+  * Angus Cows (common)
+  * Nigerian Dwarf Goats (common)
+  * Dutch Rabbits (common)
+  * Large Black Pigs (common)
+  * Opal Peacocks (common)
+  * Badgers (common)
+  * Squirrels (common)
+  * Song Birds (common)
+  * Hedgehogs (common)
+  * Foxes (common)
 
 *Vegetables*
 
@@ -230,7 +248,8 @@ source of uranium.
 
 *Animals*
 
-  *
+  * Reindeer (common)
+  * Brown Bears (uncommon)
 
 *Vegetables*
 
@@ -258,7 +277,14 @@ surface!
 
 *Animals*
 
-  *
+  * Friesian Cows (common)
+  * Suffolk Sheep (common)
+  * Pygmy Goats (common)
+  * Duroc Pigs (common)
+  * Purple Peacocks (common)
+  * Mules (common)
+  * Cottontail Rabbits (Common)
+  * Blaze (in caves)
 
 *Vegetables*
 
@@ -287,7 +313,13 @@ where the mysterious Iron Golems which defend villagers come from...
 
 *Animals*
 
-  *
+  * Angora Rabbits (common)
+  * Llama (common)
+  * Wolves (common)
+  * Naga (rare)
+  * Wolves (common)
+  * Iron Golems (in caves)
+  * Zotzpyre (in caves)
 
 *Vegetables*
 
@@ -312,7 +344,9 @@ and difficult terrain.
 
 *Animals*
 
-  *
+  * Lammergeier (uncommon)
+  * Squirrels (common)
+  * Feral Wolves (rare)
 
 *Vegetables*
 
@@ -343,7 +377,10 @@ deposited many minerals in the gravel of the ocean floor.
 
 *Animals*
 
-  *
+  * Bobbit Worms (common)
+  * Saltwater Eels (common)
+  * Jelly Fish (common)
+  * Nautilus (common)
 
 *Vegetables*
 
@@ -368,7 +405,10 @@ guardians.
 
 *Animals*
 
-  *
+  * Jelly Fish (common)
+  * Sharks (common)
+  * Whales (common)
+  * Squid (common)
 
 *Vegetables*
 
@@ -391,7 +431,9 @@ from warmer climates may still be found.
 
 *Animals*
 
-  *
+  * Shark (common)
+  * Whales (common)
+  * Squid (common)
 
 *Vegetables*
 
@@ -414,7 +456,20 @@ them ideal for large constructions projects, however.
 
 *Animals*
 
-  *
+  * Jersey Cows (common)
+  * Friesian Sheep (common)
+  * Alpine Goats (common)
+  * Leghorn Chickens (common)
+  * Yorkshire Pigs (common)
+  * Peach Peacocks (common)
+  * Boar (uncommon)
+  * Coyote (common)
+  * Geese (common)
+  * Horses (common)
+  * Hamsters (common)
+  * Jack Rabbits (common)
+  * Ferrets (common)
+  * Cave Spiders (in caves)
 
 *Vegetables*
 
@@ -440,7 +495,8 @@ sources of infinitly replenishing water in Brunel.
 
 *Animals*
 
-  *
+  * Freshwater Eels (common)
+  * Frogs ( common)
 
 *Vegetables*
 
@@ -464,7 +520,7 @@ warmer climates may still be found.
 
 *Animals*
 
-  *
+  * Freshwater Eels (common)
 
 *Vegetables*
 
@@ -483,7 +539,17 @@ warmer climates may still be found.
 
 *Animals*
 
-  *
+  * Longhorn Cows (common)
+  * Dorper Sheep (common)
+  * Kinder Goats (common)
+  * Old Spot Pigs (common)
+  * Taupe Peacock (common)
+  * Turkey (common)
+  * Donkey (common)
+  * Hamster (common)
+  * Lop Rabbits (common)
+  * Cave Spiders (in caves)
+
 
 *Vegetables*
 
@@ -511,7 +577,12 @@ into its shell.  Quite a treasure, if you can manage to catch them!
 
 *Animals*
 
-  *
+  * Slime (common)
+  * Foliaath (uncommon)
+  * Toads (common)
+  * Grottol (in caves)
+  * Lamprey (common)
+  * Witches (in shacks)
 
 *Vegetables*
 
@@ -540,7 +611,9 @@ eventually.
 
 *Animals*
 
-  *
+  * Polar Bears (uncommon)
+  * Frostmaw (rare)
+  * Zotzpyre (in caves)
 
 *Vegetables*
 
@@ -562,7 +635,8 @@ numbers there.
 
 *Animals*
 
-  *
+  *  Reinder (common)
+  * Brown Bears (uncommon)
 
 *Vegetables*
 
