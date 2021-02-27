@@ -35,7 +35,7 @@ and birds on the beach itself.
 
 *Animals*
 
-  *
+  * Horseshoe Crab
 
 *Vegetables*
 
@@ -59,7 +59,9 @@ walruses who come to sun themselves on the shore.
 
 *Animals*
 
-  *
+  * Horseshoe Crab
+  * Walrus
+  * Polar Bear (uncommon)
 
 *Vegetables*
 
