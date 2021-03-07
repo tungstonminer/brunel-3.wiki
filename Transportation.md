@@ -17,8 +17,9 @@ can't take the train to places where no tracks have been laid yet!
     stable.
   * By cart or wagon.  You can make two different kinds of vehicles to pull
     behind a draft horse (regular horses aren't quite strong enough).  The
-    regular horse cart can carry passengers, but not cargo, while the wagon can
-    not only carry passengers *and* cargo, but it also has a bed!
+    regular horse cart can carry passengers, or be equipped with a chest (by
+    right-clicking with a chest in hand) while the wagon can not only carry
+    passengers *and* cargo, but it also has a bed!
   * By steam engine.  The ultimate and preferred mode of travel!  Railcraft adds
     a selection of steam engines, minecarts, rails, signals, and much more.
     Everything you need to make a very fancy railway system.  You'll need solid
@@ -43,6 +44,8 @@ can't take the train to places where no tracks have been laid yet!
     to the Gravestone mod, you'll leave a nice grave behind so you can recover
     all your stuff later on. You could also make yourself a Jump Cushion to
     avoid that fate.
+  * By elytra.  If you are so bold as to defeat the Ender Dragon and invade an
+    end city, you'll be able to capture one of these gliding rigs.
 
 
 

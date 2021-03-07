@@ -20,7 +20,6 @@ wagon, and thereby improving your carrying capacity before your railroad is
 quite set up.
 
 
-
 ### Dairy Products
 
 You'll find that the regular Minecraft cows have been replaced with more
@@ -40,7 +39,6 @@ The cheese can then be removed from the mold, carved into blocks (using a
 Cleaver) and used in your recipes.
 
 
-
 ### Growing Fruit & Nuts
 
 HarvestCraft adds a large variety of fruit and other useful trees.  Like the
@@ -51,7 +49,6 @@ once they are mature.  The fruit will drop off the tree if it's ripe, and
 another bud will eventually form somewhere else.
 
 
-
 ### Growing Crops
 
 Brunel uses Pam's HarvestCraft to supplement the usual food crops provided by
@@ -59,7 +56,6 @@ vanilla Minecraft.  However, none of these plants can be found growing wild.
 Instead, craft seeds from the wild plants you find, and use Agricraft's crop
 sticks to cross-breed them to discover new species and unlock a world of
 culinary possibilities.
-
 
 
 ### Growing Trees
@@ -78,7 +74,6 @@ Of course, in order to cross-pollinate your trees, you're going to need the help
 of pollinating insects!  Keep an eye out for wild bee hives in your travels so
 you can re-home the hive to where it will be most useful to you.  Just be
 careful!  Bees dislike being disturbed!
-
 
 
 ### Farming Machines

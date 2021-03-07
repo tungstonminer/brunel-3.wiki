@@ -8,7 +8,6 @@ ideal conditions for large rail networks punctuated by occasional bridges and
 tunnels.
 
 
-
 ## Biomes
 
 Brunel uses the standard Minecraft biomes, but includes mods to ensure they
@@ -20,7 +19,6 @@ However, even more than in  vanilla Minecraft, each biome in Brunel is unique.
 Plants, animals, and minerals all vary from place to place, and some can only be
 found in a small handful of biomes.  This page serves as a brief field guide to
 the world of Brunel.
-
 
 
 ### Beach (gravelly)
@@ -47,7 +45,6 @@ and birds on the beach itself.
 * Trace deposits (uncommon) of various metals in the gravel
 
 
-
 ### Beach (icy)
 
 ![Beach (icy)](images/beach-icy.png)
@@ -69,7 +66,6 @@ walruses who come to sun themselves on the shore.
 
 * Limestone (common) — heavily blended into the the lower strata of the rock
 * Trace deposits (uncommon) of various metals in the gravel
-
 
 
 ### Beach (sandy)
@@ -97,7 +93,6 @@ boundary between land and sea.
 * Trace deposits (uncommon) of various metals in the gravel
 
 
-
 ### Desert
 
 ![Desert](images/desert.png)
@@ -116,7 +111,6 @@ you'd expect to find there.
 * Nigerian Dwarf Goat (uncommon, day)
 * Giant Tarantula (rare, night)
 * Blaze (rare, underground)
-
 
 *Vegetables*
 
@@ -168,7 +162,6 @@ dangerous, the man-eating plant, the Foliaath, hides among the dense foliage.
 * Emerald (rare) — crystals can be found among the lava pools
 
 
-
 ### Forest (roofed)
 
 ![Forest (roofed)](images/forest-roofed.png)
@@ -203,7 +196,6 @@ not-at-all-benign) giant spider.
 * Uranium (uncommon) — sparse near the surface, denser deep underground
 
 
-
 ### Forest (temperate)
 
 ![Forest (temperate)](images/forest-temperate.png)
@@ -232,7 +224,6 @@ variety of (mostly) harmless animals forage under the boughs.
 
 * Andesite (common) — heavily blended into the the lower strata of the rock
 * Copper (common) — sparse near the surface, denser deep underground
-
 
 
 ### Forest Hills (temperate)
@@ -325,7 +316,6 @@ fast.
 * Nickel (uncommon) — sparse near the surface, denser deep underground
 
 
-
 ### Mesa
 
 ![Mesa](images/mesa.png)
@@ -334,8 +324,7 @@ Mesas are arid biomes characterized by their massive, colorful plateaus.  They
 are also known for being the best source of gold anywhere, and are riddled with
 old mineshafts both above and below the surface.  Unfortunately, these same
 mineshafts, long abandoned, have become home to a lot of nasty creatures.  And
-that's on top of the several species of venomous creatures which live on the
-surface!
+that's on top of the packs of coyotes which live on the surface!
 
 *Animals*
 
@@ -354,7 +343,6 @@ surface!
 * Hardened Clay (common) — huge cliff walls with also extend deep underground
 * Granite (common) — forms in pockets all throughout the stone layer
 * Gold (rare) — sparse near the surface, denser deep underground
-
 
 
 ### Mountain (peaks)
@@ -384,7 +372,6 @@ where the mysterious Iron Golems which defend villagers come from...
 * Iron (common) — sparse near the surface, denser deep underground
 * Iron Gravel (common) — found scattered on the surface
 * Silver (rare) — most easily found at the roots of the mountains
-
 
 
 ### Mountain (forest)
@@ -418,7 +405,6 @@ and difficult terrain.
 * Silver (rare) — most easily found at the roots of the mountains
 
 
-
 ### Ocean (coastal)
 
 ![Ocean (coastal)](images/ocean-coastal.png)
@@ -447,7 +433,6 @@ deposited many minerals in the gravel of the ocean floor.
 * Sand (common) — large swaths of the sea floor are made up of sand
 * Limestone (common) — readily found mixed into the stone under the sea floor
 * Various Gravel Ore (uncommon) — deposited in gravel on the sea floor
-
 
 
 ### Ocean (deep)
@@ -536,7 +521,6 @@ them ideal for large constructions projects, however.
 * Apatite (common) — sparse near the surface, denser deep underground
 
 
-
 ### River
 
 ![River](images/river.png)
@@ -561,7 +545,6 @@ sources of infinitely replenishing water in Brunel.
 * Iron Gravel (uncommon) — mixed into the gravel of the river bed
 * Silver Gravel (uncommon) — mixed into the gravel of the river bed
 * Gold Gravel (rare) — mixed into the gravel of the river bed
-
 
 
 ### River (frozen)
@@ -611,6 +594,7 @@ warmer climates may still be found.
 * Granite (common) — heavily mixed into the rock layers
 * Aluminum (uncommon) — sparse near the surface, denser deep underground
 * Redstone (rare) — crystals grow most abundently among the lava pools
+
 
 ### Swamp
 
@@ -681,6 +665,7 @@ eventually.
 * Lead (uncommon) — sparse near the surface, denser deep underground
 * Lapis (rare) — forms in clusters around lava lakes
 
+
 ### Tundra (ice spikes)
 
 ![Tundra (ice spikes)](images/tundra-ice-spikes.png)
@@ -705,13 +690,11 @@ numbers there.
 * Lapis (rare) — forms in clusters around lava lakes
 
 
-
 ## Alternate Dimensions
 
 For the truely brave (reckless?) explorer, you can even teleport yourself out of
 space and time into entirely other dimensions.  Trips into none of them are to
 be taken lightly.
-
 
 
 ### The End
@@ -737,7 +720,6 @@ liked to it...
 *Minerals*
 
 * Endstone (common) — makes up the body of the many floating islands
-
 
 
 ### The Nether

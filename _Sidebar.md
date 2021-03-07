@@ -2,15 +2,17 @@
 
 ### In the game
 
-* [Food](Agriculture)
+* [Start Here](Start-Here)
+
+* [Agriculture](Agriculture)
 * [Geography](Geography)
 * [Navigation](Navigation)
 * [Transportation](Transportation)
 * [Trading](Trading)
 * [UI Tweaks](UI-Tweaks)
-* [Starting Out](Starting-Out)
 
 ### About
 
 * [Server](Server)
 * [Mod List](Mod-List)
+* [Donate](https://patreon.com/tungstonminer)
