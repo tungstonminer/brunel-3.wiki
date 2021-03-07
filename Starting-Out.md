@@ -6,6 +6,8 @@ skeletons hunting you after nightfall.
 
 
 
+## Game Mechanics
+
 ### Health & Healing
 
 Players in Brunel *do not* regenerate.  Once you've been hurt, you stay hurt
@@ -13,6 +15,28 @@ until you either sleep (restoring half health), use a healing potion, or apply
 one of the following healing aids: Salve, Plaster, Bandage, Medikit.
 
 
+
+### Hunger
+
+Brunel has several changes to the hunger system.  First, and most important, the
+player's hunger meter is *always* diminishing: even when standing still.  This
+will make finding food a much higher priority.  Second, if you repeatedly eat
+the same foods over and over, they will provide less and less benefit.  So,
+you'll need to vary your diet to thrive and survive.
+
+
+
+### Sleeping
+
+You have two options for sleeping in Brunel: the regular bed and a sleeping bag.
+The former allows to both change your re-spawn location *and* to get a night's
+sleep.  The latter *only* lets you sleep *without* resetting your spawn
+location.  Finally, on a server environment, the night only passes if 75% of the
+players above ground are in their beds (people mining below ground don't count).
+
+
+
+## Finding Resources
 
 ### Finding Food
 
@@ -30,6 +54,30 @@ Finally, there are wild fruit trees scattered in most biomes.  Right-click to
 harvest the fruits, and keep track of where your found the tree so you can
 harvest them again when the fruit grows back.  You can even use the fruit to
 create seeds to grow your own fruit trees.
+
+
+
+### Obtaining Water
+
+If you've played Minecraft before, you'll know that two water blocks with a gap
+in between will automatically "fill in" the missing water block in between.
+Players frequently use this to create an infinite supply of water.  In Brunel,
+this only happens if you're in a river or ocean biome.  So, obtaining a supply
+of water in other biomes is a bit more tricky.
+
+Your first option is to situate yourself near an ocean or river, and fetch water
+in a bucket.  When this gets tedious, you can use the Pump (from Immersive
+Engineering) to pipe water where you need it.
+
+Another option is to set up one of the various rain tank options (e.g, the Rain
+Tank from Forestry, the Water Tank from Agricraft, or the Water Tank Siding from
+Railcraft).  These all collect water slowly, but continuously.
+
+Finally, if you have a lot of resources, you can build the Groundwater Pump from
+Waterworks.  This will provide a large supply of water at the cost of powering
+the machine.
+
+However, you can't just drink any old water, which leads us to...
 
 
 
@@ -54,16 +102,6 @@ obtained in several ways (often connected to obtaining water):
 
 
 
-### Sleeping
-
-You have two options for sleeping in Brunel: the regular bed and a sleeping bag.
-The former allows to both change your re-spawn location *and* to get a night's
-sleep.  The latter *only* lets you sleep *without* resetting your spawn
-location.  Finally, on a server environment, the night only passes if 75% of the
-players above ground are in their beds (people mining below ground don't count).
-
-
-
 ### String & Wool
 
 Wool is pretty easy to come by as there are breeds of sheep in many biomes all
@@ -76,28 +114,6 @@ with a Wooden Hand Rake.  This process is fairly inefficient, though.  Later on,
 you can get more string by using a Crusher machine, but an even better approach
 is to attempt to cross-breed plants (like flax) which naturally produce string,
 or to cross-breed hemp, whose fibers can be made into string.
-
-
-
-### Obtaining Water
-
-If you've played Minecraft before, you'll know that two water blocks with a gap
-in between will automatically "fill in" the missing water block in between.
-Players frequently use this to create an infinite supply of water.  In Brunel,
-this only happens if you're in a river or ocean biome.  So, obtaining a supply
-of water in other biomes is a bit more tricky.
-
-Your first option is to situate yourself near an ocean or river, and fetch water
-in a bucket.  When this gets tedious, you can use the Pump (from Immersive
-Engineering) to pipe water where you need it.
-
-Another option is to set up one of the various rain tank options (e.g, the Rain
-Tank from Forestry, the Water Tank from Agricraft, or the Water Tank Siding from
-Railcraft).  These all collect water slowly, but continuously.
-
-Finally, if you have a lot of resources, you can build the Groundwater Pump from
-Waterworks.  This will provide a large supply of water at the cost of powering
-the machine.
 
 
 

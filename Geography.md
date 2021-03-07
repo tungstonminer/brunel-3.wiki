@@ -35,16 +35,16 @@ and birds on the beach itself.
 
 *Animals*
 
-  * Horseshoe Crabs (common)
+* Walrus
 
 *Vegetables*
 
-  * None, though often close to forests
+* None, though often close to forests
 
 *Minerals*
 
-  * Limestone (common) — heavily blended into the the lower strata of the rock
-  * Trace deposits (uncommon) of various metals in the gravel
+* Limestone (common) — heavily blended into the the lower strata of the rock
+* Trace deposits (uncommon) of various metals in the gravel
 
 
 
@@ -59,18 +59,16 @@ walruses who come to sun themselves on the shore.
 
 *Animals*
 
-  * Horseshoe Crabs (common)
-  * Walrus (common)
-  * Polar Bears (uncommon)
+* None
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Limestone (common) — heavily blended into the the lower strata of the rock
-  * Trace deposits (uncommon) of various metals in the gravel
+* Limestone (common) — heavily blended into the the lower strata of the rock
+* Trace deposits (uncommon) of various metals in the gravel
 
 
 
@@ -86,16 +84,17 @@ boundary between land and sea.
 
 *Animals*
 
-  *Crabs (common)
+* Crab (common)
+* Horseshoe Crab (uncommon)
 
 *Vegetables*
 
-  * Sugar Cane
+* Sugar Cane
 
 *Minerals*
 
-  * Limestone (common) — heavily blended into the the lower strata of the rock
-  * Trace deposits (uncommon) of various metals in the gravel
+* Limestone (common) — heavily blended into the the lower strata of the rock
+* Trace deposits (uncommon) of various metals in the gravel
 
 
 
@@ -112,23 +111,26 @@ you'd expect to find there.
 
 *Animals*
 
-  * Coyotes (common)
-  * Tarantulas (uncommon)
-  * Blaze (in caves)
+* Hamster (common, day)
+* Jack Rabbit (common, twilight)
+* Nigerian Dwarf Goat (uncommon, day)
+* Giant Tarantula (rare, night)
+* Blaze (rare, underground)
+
 
 *Vegetables*
 
-  * Giant Cactus
-  * Dwarf Cactus
-  * Dry shrub
+* Giant Cactus
+* Dwarf Cactus
+* Dry shrub
 
 *Minerals*
 
-  * Netherrack (common) — deep underground, eventually replacing stone entirely
-  * Quartz (common) — embedded in the netherrack
-  * Soulsand (uncommon) - sometimes lines cave floors where netherrack is found
-  * Glowstone (uncommon) - can be found growing from ceilings in deep caves
-  * Saltpeter (rare) — in the sandstone layer, reforms over time
+* Netherrack (common) — deep underground, eventually replacing stone entirely
+* Quartz (common) — embedded in the netherrack
+* Soulsand (uncommon) - sometimes lines cave floors where netherrack is found
+* Glowstone (rare) - can be found growing from ceilings in deep caves
+* Saltpeter (rare) — buried in the surface sand, regenerates over time
 
 
 ### Forest (jungle)
@@ -143,25 +145,27 @@ dangerous, the man-eating plant, the Foliaath, hides among the dense foliage.
 
 *Animals*
 
-  * Dart Frogs (common)
-  * Song Birds (common)
-  * Parrots (common)
-  * Ocelots (uncommon)
-  * Foliaath (uncommon)
+* Parrot (common, day)
+* Orpington Chicken (common, day)
+* Duroc Pig (common, day)
+* Peacock (common, day
+* Dartfrog (uncommon, night)
+* Ocelot (rare, night)
+* Foliaath (very rare)
 
 
 *Vegetables*
 
-  * Jungle Trees
-  * Vines
-  * Cocoa Pods
-  * Melons
-  * Tropical Fruit Trees
+* Jungle Trees
+* Vines
+* Cocoa Pods
+* Melons
+* Tropical Fruit Trees
 
 *Minerals*
 
-  * Zinc (uncommon) — sparse near the surface, denser deep underground
-  * Emerald (rare) — crystals can be found among the lava pools
+* Zinc (uncommon) — sparse near the surface, denser deep underground
+* Emerald (rare) — crystals can be found among the lava pools
 
 
 
@@ -170,32 +174,33 @@ dangerous, the man-eating plant, the Foliaath, hides among the dense foliage.
 ![Forest (roofed)](images/forest-roofed.png)
 
 The roofed forest is a temperate forest made up of huge, squat trees whose dense
-foliage forms a nearly complete roof.  Many unusual creatures take advantage of
-the darkness (particularly at night) to make their home.  The mild climate and
-nearly perpetual dim light also provides the perfect home for giant mushrooms,
-and that most bizzare of ruminants, the Mooshroom.  At night, even more unusual
-creatures come out including the beautiful (and benign) Lantern, and the ugly
-(and not-at-all-benign) giant spider.
+foliage forms a nearly complete roof.  Radiation has created many unusual
+creatures which take advantage of the darkness (particularly at night) to make
+their home.  The mild climate and nearly perpetual dim light also provides the
+perfect home for giant mushrooms, at night, even more unusual creatures come out
+including the beautiful (and benign) Lantern, and the ugly (and
+not-at-all-benign) giant spider.
 
 *Animals*
 
-  * Mooshroom Cows (common)
-  * Song Birds (common)
-  * Phesants (common)
-  * Havana Rabbits (common)
+* Large Black Pig (day, common)
+* Friesian Sheep (day, common)
+* Angus Cow (day, common)
+* Lop Rabbit (day, common)
+* Giant Spider (night, rare)
 
 *Vegetables*
 
-  * Dark Oak Tree
-  * Temperate Fruit Trees
-  * Various flowers
-  * Giant Red & Brown Mushrooms
-  * Common Red & Brown Mushrooms
+* Dark Oak Tree
+* Temperate Fruit Trees
+* Various flowers
+* Giant Red & Brown Mushrooms
+* Common Red & Brown Mushrooms
 
 *Minerals*
 
-  * Andesite (common) — heavily blended into the the lower strata of the rock
-  * Copper (common) — sparse near the surface, denser deep underground
+* Abyssal Stone (common) — heavily blended into the rock
+* Uranium (uncommon) — sparse near the surface, denser deep underground
 
 
 
@@ -204,35 +209,89 @@ creatures come out including the beautiful (and benign) Lantern, and the ugly
 ![Forest (temperate)](images/forest-temperate.png)
 
 Temperate forests are shady, quiet places, filled with birch and oaks trees.  A
-variety of (mostly) harmless animals forage under the boughs.  One does have to
-look out for the Tasmanian Devil after nightfall, though.  For such little
-creatures, they have a well-deserved reputation for ferocity and are very
-territorial.
+variety of (mostly) harmless animals forage under the boughs.
 
 *Animals*
 
-  * Angus Cows (common)
-  * Nigerian Dwarf Goats (common)
-  * Dutch Rabbits (common)
-  * Large Black Pigs (common)
-  * Opal Peacocks (common)
-  * Badgers (common)
-  * Squirrels (common)
-  * Song Birds (common)
-  * Hedgehogs (common)
-  * Foxes (common)
+* Squirrel (common, day)
+* Songbird (common, day)
+* Cottontail Rabbit (common, twilight)
+* Deer (uncommon, day)
+* Wyandotte Chicken (uncommon, day)
+* Jacob Sheep (uncommon, day)
+* Holstein Cow (uncommon, day)
+* Fox (uncommon, night)
 
 *Vegetables*
 
-  * Oak & Birch Tree
-  * Various flowers
-  * Temperate Fruit Trees
+* Oak & Birch Tree
+* Various flowers
+* Temperate Fruit Trees
 
 *Minerals*
 
-  * Andesite (common) — heavily blended into the the lower strata of the rock
-  * Copper (common) — sparse near the surface, denser deep underground
+* Andesite (common) — heavily blended into the the lower strata of the rock
+* Copper (common) — sparse near the surface, denser deep underground
 
+
+
+### Forest Hills (temperate)
+
+![Forest Hills (temperate)](images/forest-temperate.png)
+
+Temperate forests are shady, quiet places, filled with birch and oaks trees.  As
+the elevation increases, the usual population of animals shifts a bit and a
+whole different set of fauna can be found.
+
+*Animals*
+
+* Pheasant (common, day)
+* Rhode Island Chicken (common, day)
+* Large White Pig (common, day)
+* Badger (uncommon, day)
+* Hereford Cow (uncommon, day)
+* Fox (uncommon, night)
+* Black Bear (rare, day)
+
+*Vegetables*
+
+* Oak & Birch Tree
+* Various flowers
+* Temperate Fruit Trees
+
+*Minerals*
+
+* Andesite (common) — heavily blended into the the lower strata of the rock
+* Copper (common) — sparse near the surface, denser deep underground
+
+
+### Forest (snowy taiga)
+
+![Forest (snowy taiga)](images/forest-taiga-snowy.png)
+
+In the northern reaches of the spruce forests, he forests are the same, but the
+permanent snow covering the trees and ground require the fauna to be heartier to
+survive.  So, while the general character of the land remains the same, you can
+expect to find feral wolves (much fiercer than the usual kind), and the fabled
+reindeer ghost: the Hirschgeist.
+
+*Animals*
+
+* Fainting Goat (common, day)
+* Reindeer (uncommon, day)
+* Feral Wolf (rare, twilight)
+* Hirschgeist (very rare, night)
+
+*Vegetables*
+
+* Spruce Tree
+* Maple Tree
+* Pumpkin
+
+*Minerals*
+
+* Diorite (common) — forms in pockets all throughout the stone layer
+* Nickel (uncommon) — sparse near the surface, denser deep underground
 
 
 ### Forest (taiga)
@@ -243,24 +302,27 @@ In the colder climates, tall spruce trees make up massive, bushy, dark green
 forests.  Animals accustomed to the cold can be found pushing through the dense
 branches and snow.  The grizzly bears, while not overtly hostile, should be
 given a wide berth as they are very dangerous when aggravated.  And fast.  Very
-fast.  You'll want to risk it, though, because the these regions are the only
-source of uranium.
+fast.
 
 *Animals*
 
-  * Reindeer (common)
-  * Brown Bears (uncommon)
+* Dorset Sheep (common, day, hills)
+* Turkey (uncommon, day)
+* Havana Rabbit (uncommon, twilight)
+* Wolf (uncommon, day, hills)
+* Moose (rare, day, hills)
+* Brown Bear (rare, day)
 
 *Vegetables*
 
-  * Spruce Tree
-  * Maple Tree
-  * Pumpkin
+* Spruce Tree
+* Maple Tree
+* Pumpkin
 
 *Minerals*
 
-  * Abyssal Stone (common) — forms in pockets all throughout the stone layer
-  * Uranium (uncommon) — sparse near the surface, denser deep underground
+* Diorite (common) — forms in pockets all throughout the stone layer
+* Nickel (uncommon) — sparse near the surface, denser deep underground
 
 
 
@@ -277,25 +339,21 @@ surface!
 
 *Animals*
 
-  * Friesian Cows (common)
-  * Suffolk Sheep (common)
-  * Pygmy Goats (common)
-  * Duroc Pigs (common)
-  * Purple Peacocks (common)
-  * Mules (common)
-  * Cottontail Rabbits (Common)
-  * Blaze (in caves)
+* Pygmy Goat (common, day)
+* Suffolk Sheep (uncommon, day)
+* Donkey (uncommon, day)
+* Coyote (uncommon, night)
 
 *Vegetables*
 
-  * Stunted Oak Tree
-  * Dry shrub
+* Stunted Oak Tree
+* Dry shrub
 
 *Minerals*
 
-  * Hardened Clay (common) — huge cliff walls with also extend deep underground
-  * Granite (common) — forms in pockets all throughout the stone layer
-  * Gold (rare) — sparse near the surface, denser deep underground
+* Hardened Clay (common) — huge cliff walls with also extend deep underground
+* Granite (common) — forms in pockets all throughout the stone layer
+* Gold (rare) — sparse near the surface, denser deep underground
 
 
 
@@ -313,24 +371,19 @@ where the mysterious Iron Golems which defend villagers come from...
 
 *Animals*
 
-  * Angora Rabbits (common)
-  * Llama (common)
-  * Wolves (common)
-  * Naga (rare)
-  * Wolves (common)
-  * Iron Golems (in caves)
-  * Zotzpyre (in caves)
+* Lammergeier (common, day)
+* Naga (rare, day)
 
 *Vegetables*
 
-  * Spruce Tree
+* Spruce Tree
 
 *Minerals*
 
-  * Marble (common) — mixed throughout the stone layers
-  * Iron (common) — sparse near the surface, denser deep underground
-  * Iron Gravel (common) — found scattered on the surface
-  * Silver (rare) — most easily found at the roots of the mountains
+* Marble (common) — mixed throughout the stone layers
+* Iron (common) — sparse near the surface, denser deep underground
+* Iron Gravel (common) — found scattered on the surface
+* Silver (rare) — most easily found at the roots of the mountains
 
 
 
@@ -344,25 +397,25 @@ and difficult terrain.
 
 *Animals*
 
-  * Lammergeier (uncommon)
-  * Squirrels (common)
-  * Feral Wolves (rare)
+* Alpine Goat (common, day)
+* Chincilla Rabbit (uncommon, twilight)
+* Wolf (uncommon, night)
+* Llama (rare, day)
 
 *Vegetables*
 
-  * Spruce Tree
-  * Oak Tree
-  * Temperate Fruit Trees
-  * Pumpkin
-  * Various flowers
-  * Frost Garden
+* Spruce Tree
+* Oak Tree
+* Temperate Fruit Trees
+* Pumpkin
+* Various flowers
 
 *Minerals*
 
-  * Marble (common) — mixed throughout the stone layers
-  * Iron (common) — sparse near the surface, denser deep underground
-  * Iron Gravel (common) — found scattered on the surface
-  * Silver (rare) — most easily found at the roots of the mountains
+* Marble (common) — mixed throughout the stone layers
+* Iron (common) — sparse near the surface, denser deep underground
+* Iron Gravel (common) — found scattered on the surface
+* Silver (rare) — most easily found at the roots of the mountains
 
 
 
@@ -377,20 +430,23 @@ deposited many minerals in the gravel of the ocean floor.
 
 *Animals*
 
-  * Bobbit Worms (common)
-  * Saltwater Eels (common)
-  * Jelly Fish (common)
-  * Nautilus (common)
+* Squid (common)
+* Jellyfish (common)
+* Saltwater Eel (common)
+* Bobbit Worm (uncommon)
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Clay (common) — large swaths of the sea floor are made up of clay
-  * Limestone (common) — readily found mixed into the stone under the sea floor
-  * Various Gravel Ore (uncommon) — deposited in gravel on the sea floor
+* Water (common) — water blocks will reform infinitely in this biome
+* Clay (common) — large swaths of the sea floor are made up of clay
+* Gravel (common) — large swaths of the sea floor are made up of gravel
+* Sand (common) — large swaths of the sea floor are made up of sand
+* Limestone (common) — readily found mixed into the stone under the sea floor
+* Various Gravel Ore (uncommon) — deposited in gravel on the sea floor
 
 
 
@@ -399,26 +455,30 @@ deposited many minerals in the gravel of the ocean floor.
 ![Ocean (deep)](images/ocean-deep.png)
 
 Far out to sea, larger sea animals have more room, and smaller animals,
-dependant upon the rich interactions with the ocean floor, are rarer.  Here you
-will also find strange underwater temples with great riches and fierce
-guardians.
+dependant upon the rich interactions with the ocean floor, are rarer.  In
+particular, the sharks are fierce predators, and are known to chase travelers in
+boats.  Here you will also find strange underwater temples with great riches and
+fierce guardians.
 
 *Animals*
 
-  * Jelly Fish (common)
-  * Sharks (common)
-  * Whales (common)
-  * Squid (common)
+* Jellyfish (common)
+* Nautilus (uncommon)
+* Shark (rare)
+* Whale (rare)
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Clay (common) — large swaths of the sea floor are made up of clay
-  * Various Gravel Ore (uncommon) — deposited in gravel on the sea floor
-
+* Water (common) — water blocks will reform infinitely in this biome
+* Clay (common) — large swaths of the sea floor are made up of clay
+* Gravel (common) — large swaths of the sea floor are made up of gravel
+* Sand (common) — large swaths of the sea floor are made up of sand
+* Limestone (common) — readily found mixed into the stone under the sea floor
+* Various Gravel Ore (uncommon) — deposited in gravel on the sea floor
 
 
 ### Ocean (frozen)
@@ -431,19 +491,20 @@ from warmer climates may still be found.
 
 *Animals*
 
-  * Shark (common)
-  * Whales (common)
-  * Squid (common)
+* Whale (rare)
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Clay (common) — large swaths of the sea floor are made up of clay
-  * Various Gravel Ore (uncommon) — deposited in gravel on the sea floor
-
+* Water (common) — water blocks will reform infinitely in this biome
+* Clay (common) — large swaths of the sea floor are made up of clay
+* Gravel (common) — large swaths of the sea floor are made up of gravel
+* Sand (common) — large swaths of the sea floor are made up of sand
+* Limestone (common) — readily found mixed into the stone under the sea floor
+* Various Gravel Ore (uncommon) — deposited in gravel on the sea floor
 
 
 ### Plains
@@ -456,30 +517,23 @@ them ideal for large constructions projects, however.
 
 *Animals*
 
-  * Jersey Cows (common)
-  * Friesian Sheep (common)
-  * Alpine Goats (common)
-  * Leghorn Chickens (common)
-  * Yorkshire Pigs (common)
-  * Peach Peacocks (common)
-  * Boar (uncommon)
-  * Coyote (common)
-  * Geese (common)
-  * Horses (common)
-  * Hamsters (common)
-  * Jack Rabbits (common)
-  * Ferrets (common)
-  * Cave Spiders (in caves)
+* Leghorn Chicken (common, day)
+* Dorper Sheep (common, day)
+* Angora Goat (common, day)
+* Gray Ferret (common, night)
+* Friesian Cow (uncommon, day)
+* Draft Horse (uncommon, day)
+* Dutch Rabbit (uncommon, twilight)
 
 *Vegetables*
 
-  * Oak Tree
-  * Various flowers
+* Oak Tree
+* Various flowers
 
 *Minerals*
 
-  * Tin (common) — sparse near the surface, denser deep underground
-  * Apatite (common) — sparse near the surface, denser deep underground
+* Tin (common) — sparse near the surface, denser deep underground
+* Apatite (common) — sparse near the surface, denser deep underground
 
 
 
@@ -491,22 +545,22 @@ River cut through most biomes, and carry the rainfall back out to the sea. In
 this process, they often pick up various minerals which wind up deposited into
 the gravel in the river bed.  Rivers also teem with fish, and so are an easy
 source of food early on.  Finally, like oceans, rivers are one of the few
-sources of infinitly replenishing water in Brunel.
+sources of infinitely replenishing water in Brunel.
 
 *Animals*
 
-  * Freshwater Eels (common)
-  * Frogs ( common)
+* Freshwater Eel (common)
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Iron Gravel (uncommon) — mixed into the gravel of the river bed
-  * Silver Gravel (uncommon) — mixed into the gravel of the river bed
-  * Gold Gravel (rare) — mixed into the gravel of the river bed
+* Water (common) — water blocks will reform infinitely in this biome
+* Iron Gravel (uncommon) — mixed into the gravel of the river bed
+* Silver Gravel (uncommon) — mixed into the gravel of the river bed
+* Gold Gravel (rare) — mixed into the gravel of the river bed
 
 
 
@@ -520,17 +574,18 @@ warmer climates may still be found.
 
 *Animals*
 
-  * Freshwater Eels (common)
+* None
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Iron Gravel (uncommon) — mixed into the gravel of the river bed
-  * Silver Gravel (uncommon) — mixed into the gravel of the river bed
-  * Gold Gravel (rare) — mixed into the gravel of the river bed
+* Water (common) — water blocks will reform infinitely in this biome
+* Iron Gravel (uncommon) — mixed into the gravel of the river bed
+* Silver Gravel (uncommon) — mixed into the gravel of the river bed
+* Gold Gravel (rare) — mixed into the gravel of the river bed
 
 
 ### Savanna
@@ -539,28 +594,23 @@ warmer climates may still be found.
 
 *Animals*
 
-  * Longhorn Cows (common)
-  * Dorper Sheep (common)
-  * Kinder Goats (common)
-  * Old Spot Pigs (common)
-  * Taupe Peacock (common)
-  * Turkey (common)
-  * Donkey (common)
-  * Hamster (common)
-  * Lop Rabbits (common)
-  * Cave Spiders (in caves)
-
+* Toad (common, day)
+* Kinder Goat (common, day)
+* Merino Sheep (common, day)
+* Longhorn Cow (uncommon, day)
+* Horse (rare, day)
+* Rex Rabbit (common, twilight)
 
 *Vegetables*
 
-  * Acacia Tree
-  * Various Flowers
+* Acacia Tree
+* Various Flowers
 
 *Minerals*
 
-  * Granite (common) — heavily mixed into the rock layers
-  * Redstone (common) — crystals grow most abundently among the lava pools
-  * Aluminum (common) — sparse near the surface, denser deep underground
+* Granite (common) — heavily mixed into the rock layers
+* Aluminum (uncommon) — sparse near the surface, denser deep underground
+* Redstone (rare) — crystals grow most abundently among the lava pools
 
 ### Swamp
 
@@ -577,27 +627,31 @@ into its shell.  Quite a treasure, if you can manage to catch them!
 
 *Animals*
 
-  * Slime (common)
-  * Foliaath (uncommon)
-  * Toads (common)
-  * Grottol (in caves)
-  * Lamprey (common)
-  * Witches (in shacks)
+* Frog (common, day)
+* Goose (common, day)
+* Yorkshire Pig (common, day)
+* Peacock (uncommon, day)
+* Slime (uncommon, night)
+* Jersey Cow (rare, day)
+* Grottol (rare, underground)
+* Witch (rare, in huts)
 
 *Vegetables*
 
-  * Oak Tree
-  * Vine
-  * Red & Brown Mushrooms
-  * Pumpkin
-  * Orchid
-  * Sugar Cane
-  * Lilypad
+* Oak Tree
+* Vine
+* Red & Brown Mushrooms
+* Pumpkin
+* Orchid
+* Sugar Cane
+* Lilypad
 
 *Minerals*
 
-  * Coal (common) — dense packed deposits just under the surface
-  * Diamond (rare) — forms in clusters around lava lakes
+* Basalt (common) — heavily mixed into the rock layers
+* Coal (common) — dense packed deposits just under the surface
+* Diamond (rare) — forms in clusters around lava lakes
+
 
 ### Tundra
 
@@ -611,19 +665,21 @@ eventually.
 
 *Animals*
 
-  * Polar Bears (uncommon)
-  * Frostmaw (rare)
-  * Zotzpyre (in caves)
+* New Zealand Rabbit (twilight, uncommon)
+* White Ferret (rare, day)
+* Polar Bear (rare, day)
+* Frostmaw (very rare, night)
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Quarried Stone (common) — large flat deposits underground
-  * Lead (common) — sparse near the surface, denser deep underground
-  * Packed Ice (uncommon) — buried in moutain sides
+* Quarried Stone (common) — large flat deposits underground
+* Packed Ice (uncommon) — buried in moutain sides
+* Lead (uncommon) — sparse near the surface, denser deep underground
+* Lapis (rare) — forms in clusters around lava lakes
 
 ### Tundra (ice spikes)
 
@@ -635,18 +691,18 @@ numbers there.
 
 *Animals*
 
-  *  Reinder (common)
-  * Brown Bears (uncommon)
+* Frostmaw (rare)
 
 *Vegetables*
 
-  * None
+* None
 
 *Minerals*
 
-  * Packed Ice (common) — huge spikes which dominate the landscape
-  * Quarried Stone (common) — large flat deposits underground
-  * Lead (common) — sparse near the surface, denser deep underground
+* Packed Ice (common) — huge spikes which dominate the landscape
+* Quarried Stone (common) — large flat deposits underground
+* Lead (uncommon) — sparse near the surface, denser deep underground
+* Lapis (rare) — forms in clusters around lava lakes
 
 
 
@@ -670,17 +726,17 @@ liked to it...
 
 *Animals*
 
-  * Ender Dragon (*he'll* find *you*)
-  * Enderman (common)
-  * Shulker (common, in cities)
+* Ender Dragon (*he'll* find *you*)
+* Enderman (common)
+* Shulker (common, in cities)
 
 *Vegetables*
 
-  * Chorus Tree
+* Chorus Tree
 
 *Minerals*
 
-  * Endstone (common) — makes up the body of the many floating islands
+* Endstone (common) — makes up the body of the many floating islands
 
 
 
@@ -699,21 +755,21 @@ him. Although, surely, only the true demented would dare such a thing!
 
 *Animals*
 
-  * Zombie Pigman (common)
-  * Ghast (uncommon)
-  * Wither Skeleton (common, in Nether Fortresses)
-  * Blaze (uncommon, in Nether Fortresses)
-  * Skeleton (uncommon)
-  * Zombie (rare)
-  * Zombie Villager (rare)
+* Zombie Pigman (common)
+* Ghast (uncommon)
+* Wither Skeleton (common, in Nether Fortresses)
+* Blaze (uncommon, in Nether Fortresses)
+* Skeleton (uncommon)
+* Zombie (rare)
+* Zombie Villager (rare)
 
 *Vegetables*
 
-  * Nether Wart
+* Nether Wart — only in Nether Fortresses
 
 *Minerals*
 
-  * Netherrack (common) — all around
-  * Quartz (common) — embedded in the walls of the cave
-  * Glowstone (common) — in stalagtites
-  * Soul Sand (uncommon) — in patches along the cave floor
+* Netherrack (common) — all around
+* Quartz (common) — embedded in the walls of the cave
+* Glowstone (common) — in stalagtites
+* Soul Sand (uncommon) — in patches along the cave floor
