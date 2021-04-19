@@ -120,6 +120,8 @@ you'd expect to find there.
 
 *Minerals*
 
+* Sand (very common) — available in great abundance right on the surface
+* Sandstone (very common) — can be found just below the surface sand
 * Netherrack (common) — deep underground, eventually replacing stone entirely
 * Quartz (common) — embedded in the netherrack
 * Soulsand (uncommon) - sometimes lines cave floors where netherrack is found
@@ -361,6 +363,7 @@ where the mysterious Iron Golems which defend villagers come from...
 
 * Lammergeier (common, day)
 * Naga (rare, day)
+* Iron Golem (very rare, underground)
 
 *Vegetables*
 
@@ -542,6 +545,7 @@ sources of infinitely replenishing water in Brunel.
 *Minerals*
 
 * Water (common) — water blocks will reform infinitely in this biome
+* Clay (uncommon) — clay can sometimes be found along the river bed
 * Iron Gravel (uncommon) — mixed into the gravel of the river bed
 * Silver Gravel (uncommon) — mixed into the gravel of the river bed
 * Gold Gravel (rare) — mixed into the gravel of the river bed
@@ -566,6 +570,7 @@ warmer climates may still be found.
 *Minerals*
 
 * Water (common) — water blocks will reform infinitely in this biome
+* Clay (uncommon) — clay can sometimes be found along the river bed
 * Iron Gravel (uncommon) — mixed into the gravel of the river bed
 * Silver Gravel (uncommon) — mixed into the gravel of the river bed
 * Gold Gravel (rare) — mixed into the gravel of the river bed
@@ -632,6 +637,7 @@ into its shell.  Quite a treasure, if you can manage to catch them!
 
 *Minerals*
 
+* Clay (common) — easily found under the water
 * Basalt (common) — heavily mixed into the rock layers
 * Coal (common) — dense packed deposits just under the surface
 * Diamond (rare) — forms in clusters around lava lakes
