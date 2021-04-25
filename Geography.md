@@ -153,10 +153,21 @@ dangerous, the man-eating plant, the Foliaath, hides among the dense foliage.
 *Vegetables*
 
 * Jungle Trees
+* Banana Tree (around edges)
+* Lemon Tree (around edges)
+* Orange Tree (around edges)
+* Lime Tree (in center)
+* Passionfruit Tree (in center)
+* Cashew Tree (in hills)
+* Lychee Tree (in hills)
+* Mango Tree (in hills)
+* Dragonfruit Tree (in moutains)
+* Jackfruit Tree (in mountains)
+* Papaya Tree (in mountains)
 * Vines
 * Cocoa Pods
 * Melons
-* Tropical Fruit Trees
+
 
 *Minerals*
 
@@ -220,7 +231,14 @@ variety of (mostly) harmless animals forage under the boughs.
 
 * Oak & Birch Tree
 * Various flowers
-* Temperate Fruit Trees
+* Almond Tree (in oak forest)
+* Gooseberry Tree (in birch forest)
+* Grapefruit Tree (in flower forest)
+* Pawpaw Tree (in birch forest)
+* Peach Tree (in birch forest)
+* Pear Tree (in oak forest)
+* Plum Tree (in oak forest)
+* Starfruit Tree (in flower forest)
 
 *Minerals*
 
@@ -249,8 +267,12 @@ whole different set of fauna can be found.
 *Vegetables*
 
 * Oak & Birch Tree
+* Walnut Tree
+* Chestnut Tree
+* Hazelnut Tree
+* Pecan Tree
+* Soursop Tree (in birch forest)
 * Various flowers
-* Temperate Fruit Trees
 
 *Minerals*
 
@@ -309,7 +331,7 @@ fast.
 *Vegetables*
 
 * Spruce Tree
-* Maple Tree
+* Persimmon Tree
 * Pumpkin
 
 *Minerals*
@@ -337,7 +359,9 @@ that's on top of the packs of coyotes which live on the surface!
 
 *Vegetables*
 
-* Stunted Oak Tree
+* Oak Tree
+* Nutmeg Tree (on mesas)
+* Vanilla Tree (on mesas)
 * Dry shrub
 
 *Minerals*
@@ -396,7 +420,8 @@ and difficult terrain.
 
 * Spruce Tree
 * Oak Tree
-* Temperate Fruit Trees
+* Olive Tree
+* Pomegranate Tree
 * Pumpkin
 * Various flowers
 
@@ -516,6 +541,8 @@ them ideal for large constructions projects, however.
 *Vegetables*
 
 * Oak Tree
+* Cherry Tree
+* Pistachio Tree
 * Various flowers
 
 *Minerals*
@@ -592,6 +619,11 @@ warmer climates may still be found.
 *Vegetables*
 
 * Acacia Tree
+* Avocado Tree
+* Coconut Tree (on rocky outcrops)
+* Fig Tree (on rocky outcrops)
+* Tamarind (on rocky outcrops)
+* Date Tree
 * Various Flowers
 
 *Minerals*
@@ -634,6 +666,12 @@ into its shell.  Quite a treasure, if you can manage to catch them!
 * Orchid
 * Sugar Cane
 * Lilypad
+* Apricot Tree
+* Breadfruit Tree
+* Durian Tree
+* Guava Tree
+* Peppercorn (on islands)
+* Rambutan (on islands)
 
 *Minerals*
 
