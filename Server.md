@@ -39,7 +39,8 @@ launcher.  If you are unfamiliar it, here's how to get started:
 ### Discord
 
 We generally keep in touch using a Discord channel.  Feel free to [join
-us](https://discord.gg/NHfuk6N)!
+us](https://discord.gg/NHfuk6N)!  If you do join, please change your nickname to
+match your in-game name to avoid confusion.
 
 
 ### Patreon
