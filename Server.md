@@ -19,9 +19,9 @@ If that sounds cool to you, create an issue in this repository containing:
 Our servers are white-listed, so you'll need to wait for someone to add you to
 the list.  While you're waiting, download this repository (just [click
 here](https://github.com/andrewminer/ad-astra/archive/master.zip)) and make
-sure you can play the modpack in a single-player world.  You'll find that the
-modpack is already configured with the official server, so you can log in as
-soon as your issue gets resolved.
+sure you can play the modpack in a single-player world.  You will be provided
+with the server's address when your request is approved.  Please allow *at
+least* 24 hours for someone to respond.
 
 
 ### Installation

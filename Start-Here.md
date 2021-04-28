@@ -56,8 +56,8 @@ Consider making a Lunch Box to help.
 
 The stack sizes for most items in the game have been changed to make it more
 difficult to carry many items around.  Most blocks (e.g., logs, cobblestone)
-have a maximum stack size of 4, while others (e.g., more ores) have a stack size
-of 2.  Other, smaller, items have larger stack sizes (e.g., torches stack to
+have a maximum stack size of 8, while others (e.g., more ores) have a stack size
+of 2.  Other, smaller, items have larger stack sizes (e.g., flowers stack to
 32), but still aren't quite the same as in vanilla Minecraft.  All this is to
 encourage the use of the Horse Cart and Wagon early on, and the use of the Steam
 Engine and minecarts later.
@@ -79,10 +79,10 @@ using the Anvil as usual.
 
 ### Brewing
 
-The Brewing Stand is likewise entirely missing from Brunel.  Instead, the
-Immersive Engineering Mixing machine allows the player to combine various potion
-ingredients, and then to pipe them into a Bottling Machine to be poured out into
-usable potion bottles.  Both machines have many other uses, of course.
+In addition to the vanilla Brewing Stand, the Immersive Engineering Mixing
+machine allows the player to combine various potion ingredients, and then to
+pipe them into a Bottling Machine to be poured out into usable potion bottles.
+Both machines have many other uses, of course.
 
 
 ### Ore Placement
