@@ -10,14 +10,9 @@ some basic ground rules:
 * Make it easy for others to figure out that you made something.
 * Don't tear up the landscape without making something better out of it.
 
-If that sounds cool to you, create an issue to request access by [clicking here](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=).
-
-Our servers are white-listed, so you'll need to wait for someone to add you to
-the list.  While you're waiting, download this repository (just [click
-here](https://github.com/andrewminer/ad-astra/archive/master.zip)) and make
-sure you can play the modpack in a single-player world.  You will be provided
-with the server's address when your request is approved.  Please allow *at
-least* 24 hours for someone to respond.
+If that sounds cool to you, you'll probably be a good fit.  Our servers are 
+white-listed, so you need to request access by [clicking here](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=) to open an
+issue.  Someone will get back to you within about 24h.
 
 
 ### Installation
