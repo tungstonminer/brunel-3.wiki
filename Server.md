@@ -10,7 +10,7 @@ some basic ground rules:
 * Make it easy for others to figure out that you made something.
 * Don't tear up the landscape without making something better out of it.
 
-If that sounds cool to you, create an issue by [clicking here](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=).
+If that sounds cool to you, create an issue to request access by [clicking here](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=).
 
 Our servers are white-listed, so you'll need to wait for someone to add you to
 the list.  While you're waiting, download this repository (just [click
