@@ -15,7 +15,7 @@ white-listed, so you need to request access by opening an issue.  Click the
 link below to create an issue requesting access.  Please allow up to 24h for
 someone to evaluate your request.
 
-[Click here to request server access](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=)
+[Click here to request server access](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=Server+Access+Request)
 
 
 ### Installation
