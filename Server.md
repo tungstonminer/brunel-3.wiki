@@ -11,8 +11,11 @@ some basic ground rules:
 * Don't tear up the landscape without making something better out of it.
 
 If that sounds cool to you, you'll probably be a good fit.  Our servers are 
-white-listed, so you need to request access by [clicking here](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=) to open an
-issue.  Someone will get back to you within about 24h.
+white-listed, so you need to request access by opening an issue.  Click the
+link below to create an issue requesting access.  Please allow up to 24h for
+someone to evaluate your request.
+
+[Request Server Access](https://github.com/tungstonminer/brunel-3/issues/new?assignees=tungstonminer&labels=server+access&template=server-access-request.md&title=)
 
 
 ### Installation
