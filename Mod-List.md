@@ -58,7 +58,6 @@ your wounds?  Fortunately, you'll be able to at least recover your things
 
 * [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement) — avoid accidental placement of blocks
 * [Fence Jumper](https://www.curseforge.com/minecraft/mc-mods/fence-jumper) — hop over fences
-* [Gold In Them Thar Hills](https://www.curseforge.com/minecraft/mc-mods/gold-in-them-thar-hills) — pan for gold in rivers
 * [Good Ol' Currency](https://www.curseforge.com/minecraft/mc-mods/good-ol-currency) — adds money and vending machines for players to populate
 * [Gravestone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) — receive a grave with your items when you die
 * [Morpheus](https://www.curseforge.com/minecraft/mc-mods/morpheus) — when one person sleeps, everyone sleeps
@@ -114,7 +113,6 @@ stuff.  We also can avail ourselves with the lingering technology from earlier
 times (Horse Power), and the latest newfangled devices (SimpleLogic Gates).
 
 * [Alternating Flux](https://www.curseforge.com/minecraft/mc-mods/alternating-flux) — adds long-distance power lines
-* [Horse Power](https://www.curseforge.com/minecraft/mc-mods/horse-power) — adds extra machines powered by actual horses on a lead
 * [Immersive Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering) — massive steampunk style machines for all purposes
 * [Immersive Petroleum](https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum) — drill for oil and refine it into fuel
 * [Immersive Tech](https://www.curseforge.com/minecraft/mc-mods/immersive-tech) — adds even more machines compatible with I.E.
@@ -146,7 +144,6 @@ horse.
 * [Railcraft](https://www.curseforge.com/minecraft/mc-mods/railcraft) — create sophisticated railways systems with steam and electric engines
 * [Signpost](https://www.curseforge.com/minecraft/mc-mods/signpost) — create waypoints and signs to direct people to them
 * [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still) — keep those darn horses from wandering off
-* [The Narrow Gate](https://www.curseforge.com/minecraft/mc-mods/the-narrow-gate) — allows horses to travel through gates
 
 ### UI Improvements
 
