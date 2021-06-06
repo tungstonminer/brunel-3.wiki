@@ -31,10 +31,9 @@ can't take the train to places where no tracks have been laid yet!
 
   * By swimming.  Make yourself a SCUBA suit from Better Diving to both move
     faster in the water, and to be able to hold your breath far longer.
-  * By boat.  It's slow, but it's better than swimming and cheap to make.
-  * By steam ship. Using the Helm and Steam Engine blocks from DaVinci's
-    Vessels, you can use any combination of blocks you like to create a ship.
-    As with a steam engine, you'll need some solid fuel to power it.
+  * By raft.  It's slow, but it's better than swimming and cheap to make.
+  * By steam ship.  Use the boats from the MoarBoats mod to create complex
+    modular boats, chains of boats, and even automated systems of boats.
 
 
 
