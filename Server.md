@@ -4,10 +4,12 @@ some basic ground rules:
 
 * Be kind and courteous to other players.
 * No uninvited player vs. player combat.
-* Do not disturb anything which appears to have been made by another player.
+* Do not disturb anything made by another player.
+* Add a sign to structures to make it clear they are yours.
+* Structures marked "common" may be used by any player so long as they treat
+  them with respect and ask on Discord before altering them.
 * Do not build anything within sight of another player's constructions without
-  talking it over with them first.
-* Make it easy for others to figure out that you made something.
+  talking it over with them first on Discord.
 * Don't tear up the landscape without making something better out of it.
 
 If that sounds cool to you, you'll probably be a good fit.  Our servers are 
