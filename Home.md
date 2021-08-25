@@ -20,15 +20,15 @@ Cathedral); household items (BiblioCraft); and lots more.  If you can't find
 something, you can even make it yourself (Chisel, Chisels & Bits).
 
 But, Brunel isn't only all technology.  Real industry starts with the products
-of the land.  So, you'll find many species of cows, pigs, etc. waiting to be
-domesticated (Animania) in nearly every corner of the land along with many wild
-animals (BetterAnimalsPlus).  While there are no zombies, skeletons, or creepers
-to contend with, you may find the bears, boars, and feral wolves are more than
-enough to warrant making a revolver for self-protection.  In addition to the
-fauna, a tremendous diversity of trees and wild plants abound (Forestry):
-including many species yet to be discovered (Agricraft).  Gone are the blocky,
-gravity-defying trees of vanilla Minecraft, and in their places are actual
-living, growing trees which must be seen to be believed (Dyanmic Trees).
+of the land.  You'll find improved cows, pigs, etc. waiting to be domesticated
+(Better Animal Models, Natural Baby Animals) in nearly every corner of the land
+along with many wild animals (BetterAnimalsPlus).  While there are no zombies,
+skeletons, or creepers to contend with, you may find the bears, boars, and feral
+wolves are more than enough to warrant making a revolver for self-protection.
+In addition to the fauna, a tremendous diversity of trees and wild plants abound
+(Forestry): including many species yet to be discovered (Agricraft).  Gone are
+the blocky, gravity-defying trees of vanilla Minecraft, and in their places are
+actual living, growing trees which must be seen to be believed (Dyanmic Trees).
 
 Even the land itself will take your breath away with smooth plains rippling into
 rolling hills and rising up to majestic mountains (Realistic Terrain

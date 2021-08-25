@@ -1,42 +1,19 @@
 ### Growing Animals
 
-In Brunel, the usual farm animals have been replaced with dozens of different
-species and breeds.  You'll find that some (but not all) cows, sheep, and goats
-produce milk suitable for making cheese, while others produce an out-sized
-amount of beef.  The same holds true for the breed variations among many other
-species.  It will prove worth your while to explore carefully as these animals
-are adapted each to their own biomes, and you'll need to do quite a bit of
-exploring to find them!
+In Brunel, most of the usual farm animals will be the familiar ones from vanilla
+Minecraft.  However, you won't find them scattered randomly about.  Each has its
+own habitat preferences, and there are quite a few others you'll find around as
+well (deer, squirrels, pheasants, etc.).  Keep an eye out as you travel to find
+new species you can keep in your farm and breed for food and other useful
+products (e.g., pheasant eggs work just fine instead of chicken eggs).
 
-Once you find them, though, the challenge isn't over.  These animals are
-particular about their environment, so you'll want to [read
-up](http://www.animaniamod.net/index.php/Main_Page) on your animal husbandry to
-make sure your animals remain happy and heathy under your care.
-
-Horses, in particular can prove valueable to breed as their speed, jumping
-ability, and health can all be improved by selective cross-breeding.  One can
-also occasionally find a larger breed of draft horses capable of pulling a
-wagon, and thereby improving your carrying capacity before your railroad is
-quite set up.
-
-
-### Dairy Products
-
-You'll find that the regular Minecraft cows have been replaced with more
-lifelike versions (courtesy of Animania).  These cows come in two genders, and
-don't produce milk by default.  Instead, you must find one of each gender, make
-sure they're nice and cozy (see above), and then they will... you know.  Once a
-calf is born, the female will begin producing milk.  Sheep and goats, likewise
-will produce milk in the same manner.
-
-The milk, itself, can be crafted directly into a Fresh Milk item which can be
-used in many recipes from HarvestCraft.  However, that's not all you can do with
-it.
-
-The milk from certain cows (Friesien, Holstein, and Jersey) and sheep can be
-poured into a Cheese Mold and left in a cool, dark place to ferment into cheese.
-The cheese can then be removed from the mold, carved into blocks (using a
-Cleaver) and used in your recipes.
+One particular challenge will be horses.  If you check out the [geography
+page](Geography), you'll see that they can only be found in warm climates with
+lots of open space.  You may find yourself having to travel quite some way to
+find them.  Once you do, however, you'll find them a good deal more useful than
+vanilla horses as you'll be able to selectively breed them to promote certain
+useful traits (health, speed, jumping ability).  Just press F3 in-game to see
+the details for any animal you happen to be looking at.
 
 
 ### Growing Fruit & Nuts
@@ -55,7 +32,9 @@ Brunel uses Pam's HarvestCraft to supplement the usual food crops provided by
 vanilla Minecraft.  However, none of these plants can be found growing wild.
 Instead, craft seeds from the wild plants you find, and use Agricraft's crop
 sticks to cross-breed them to discover new species and unlock a world of
-culinary possibilities.
+culinary possibilities.  Of course, you may run across villagers who have
+already done this work for you.  Many villages will have a greenhouse with
+irrigation and advanced crops already growing.
 
 
 ### Growing Trees
@@ -73,13 +52,13 @@ produce an incredible amount of wood.
 Of course, in order to cross-pollinate your trees, you're going to need the help
 of pollinating insects!  Keep an eye out for wild bee hives in your travels so
 you can re-home the hive to where it will be most useful to you.  Just be
-careful!  Bees dislike being disturbed!
+careful... bees dislike being disturbed!
 
 
 ### Farming Machines
 
 While Agricraft provides crop sticks for small, manual garden plots, by the time
 you get to serious food production, you're going to want to turn to the
-automated farms provided by Forestry.  These mechanized farms can handle
-anything from mushrooms to trees with aplomb, even if they *are* complex to build
-and require considerable resources to operate.
+automated farms provided by Forestry and Immersive Engineering.  These
+mechanized farms can handle anything from mushrooms to trees with aplomb, even
+if they *are* complex to build and require considerable resources to operate.

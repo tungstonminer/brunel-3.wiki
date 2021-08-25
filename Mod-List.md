@@ -12,9 +12,6 @@ and loads of opportunities to grow plenty of food to keep you going while you're
 working on the railroad.
 
 * [AgriCraft](https://www.curseforge.com/minecraft/mc-mods/agricraft) — crossbreed plants to develop new species and stronger plants
-* [Animania Base](https://www.curseforge.com/minecraft/mc-mods/animania) — add animals, cheese-making, and other mechanics
-* [Animania Extra Animals](https://www.curseforge.com/minecraft/mc-mods/animania-extra) — add lots of small critters to your world
-* [Animania Farm](https://www.curseforge.com/minecraft/mc-mods/animania-farm) — replace vanilla farm animals with many different breeds
 * [Bonsai Trees 2](https://www.curseforge.com/minecraft/mc-mods/bonsai-trees) — allows any tree to be grown in miniature
 * [Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry) — cultivate bees, trees, and loads of other farms
 * [Pam's BrewCraft](https://www.curseforge.com/minecraft/mc-mods/pams-brewcraft) — brew alcoholic beverages
@@ -140,7 +137,7 @@ a few others to help with a limited bit of travel by sea (DaVinci's Vessels:
 limited to only boats), and a few things to help with early game travel by
 horse.
 
-* [DaVinci's Vessels](https://www.curseforge.com/minecraft/mc-mods/davincis-vessels) — create custom multi-block ships to sail the seas
+* [MoarBoats](https://www.curseforge.com/minecraft/mc-mods/moar-boats) — create automatable, modular boats like water-based trains
 * [Railcraft](https://www.curseforge.com/minecraft/mc-mods/railcraft) — create sophisticated railways systems with steam and electric engines
 * [Signpost](https://www.curseforge.com/minecraft/mc-mods/signpost) — create waypoints and signs to direct people to them
 * [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still) — keep those darn horses from wandering off
@@ -186,6 +183,7 @@ appreciate the amazing diversity of terrain (Realistic Terrain Generation),
 flora (Dynamic Trees), and fauna (BetterAnimalsPlus) you'll encounter along the
 way.  Just take care... not all of the fauna are friendly (Mowzie's Mobs)!
 
+* [Better Animal Models](https://www.curseforge.com/minecraft/mc-mods/better-animal-models) — replacements for the blocky vanilla mobs
 * [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus) — dozens of wild animals
 * [Climate Control/GeographiCraft](https://www.curseforge.com/minecraft/mc-mods/climate-control-geographicraft) — make biomes appear in sensible bands by latitude
 * [CoFH World](https://www.curseforge.com/minecraft/mc-mods/cofh-world) — re-arrange where ores appear in the world

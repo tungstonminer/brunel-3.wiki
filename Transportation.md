@@ -9,17 +9,12 @@ can't take the train to places where no tracks have been laid yet!
   * By foot.  Be careful, though, about running as it will deplete your hunger
     bar rapidly. Use Spice of Life's Lunch Box to keep a wholesome variety of
     food at hand.
-  * By road. Use grass paths, reinforced concrete, or asphalt concrete to make
-    roads which allow players to walk a bit faster.
-  * By horse. You can readily make a saddle with some leather and metal, and
-    saddle a wild horse.  Unlike vanilla horses, these can be bred for speed,
-    health, or jumping power, so it may be worth some investment to set up a
-    stable.
-  * By cart or wagon.  You can make two different kinds of vehicles to pull
-    behind a draft horse (regular horses aren't quite strong enough).  The
-    regular horse cart can carry passengers, or be equipped with a chest (by
-    right-clicking with a chest in hand) while the wagon can not only carry
-    passengers *and* cargo, but it also has a bed!
+  * By road.  Use grass paths, gravel, reinforced concrete, or asphalt concrete
+    to make roads which allow players to walk a bit faster.
+  * By horse, donkey, or mule.  You can readily make a saddle with some leather
+    and metal, and saddle a wild horse.  Unlike vanilla horses, these can be
+    bred for speed, health, or jumping power, so it may be worth some investment
+    to set up a stable.
   * By steam engine.  The ultimate and preferred mode of travel!  Railcraft adds
     a selection of steam engines, minecarts, rails, signals, and much more.
     Everything you need to make a very fancy railway system.  You'll need solid
@@ -29,11 +24,11 @@ can't take the train to places where no tracks have been laid yet!
 
 ### Sea
 
-  * By swimming.  Make yourself a SCUBA suit from Better Diving to both move
-    faster in the water, and to be able to hold your breath far longer.
+  * By swimming.  Use the Diving Bottle on a boat to give yourself some extra
+    air when working underwater.
   * By raft.  It's slow, but it's better than swimming and cheap to make.
-  * By steam ship.  Use the boats from the MoarBoats mod to create complex
-    modular boats, chains of boats, and even automated systems of boats.
+  * By row boat or steam ship.  Use the boats from the MoarBoats mod to create
+    complex modular boats, chains of boats, and even automated systems of boats.
 
 
 

@@ -9,7 +9,7 @@ some basic ground rules:
   talking it over with them first on Discord.
 * Don't tear up the landscape without making something better out of it.
 
-If that sounds cool to you, you'll probably be a good fit.  Our servers are 
+If that sounds cool to you, you'll probably be a good fit.  Our servers are
 white-listed, so you need to request access by opening an issue.  Click the
 link below to create an issue requesting access.  Please allow up to 24h for
 someone to evaluate your request.

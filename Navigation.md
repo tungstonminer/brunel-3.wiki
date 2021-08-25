@@ -23,7 +23,7 @@ The surest way to navigate is to create roads with proper signage.  Although you
 can use whatever materials you like, there are certain materials which give a
 speed bonus when you travel on them.  In particular:
 
-  * Grass Path: +10%
+  * Grass Path & Gravel: +10%
   * Reinforced Concrete: +20%
   * Asphalt Concrete: +30%
 

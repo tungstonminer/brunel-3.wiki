@@ -13,6 +13,5 @@
 
 ### About
 
-* [Server](Server)
 * [Mod List](Mod-List)
 * [Donate](https://patreon.com/tungstonminer)

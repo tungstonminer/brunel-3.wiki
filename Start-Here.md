@@ -88,8 +88,8 @@ Both machines have many other uses, of course.
 ### Ore Placement
 
 All ores in Brunel are only to be found in specific biomes with the
-concentration of ore increasing the closer one gets to bedrock.  Check out the
-[Geography](Geography) page for a full guide on finding various resources.
+concentration of ore varying by type.  Check out the [Geography](Geography) page
+for a full guide on finding various resources.
 
 
 ### Smelting Ore
