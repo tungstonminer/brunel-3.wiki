@@ -28,7 +28,7 @@ and [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) to
 figure out how to use them.
 
 
-# Here's What We're Looking At (HWYLA)
+### Here's What We're Looking At (HWYLA)
 
 This mod adds a small pop-up whenever you look at a block in the world which
 tells you something about it.  At the very least, you can expect to see it's
